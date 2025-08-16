@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyc
+*.egg-info/
+.env
+.venv/
+venv/
+ENV/
+env/
+*.egg
+*.manifest
+*.spec
+
+# SQLite database
+*.db
+*.sqlite3
+
+# VS Code
+.vscode/
+.settings/
+
+# Logs
+*.log
+*.out
+*.err
+
+# Byte-compiled / optimized / DLL files
+*.so
+*.dll
+*.dylib
+
+# Build / distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Caches
+*.pytest_cache/
+.cache/
+.mypy_cache/
+.pytest_cache/
+.pyre/
+.dmypy.json
+
+# Node (if frontend uses npm)
+node_modules/
+npm-debug.log*
+
+# Environment files
+.env.*
+.envrc
